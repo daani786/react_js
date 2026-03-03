@@ -20,6 +20,9 @@ services:
       # Nginx-proxy reads this to route traffic
       VIRTUAL_HOST: react_js.local
       VIRTUAL_PORT: 3000
+      CHOKIDAR_USEPOLLING: true
+      WATCHPACK_POLLING: true
+      WDS_SOCKET_PORT: 0
     # ports:
     #   - 8000:8000
     stdin_open: true
